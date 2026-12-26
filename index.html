@@ -11,6 +11,7 @@ button[disabled]{opacity:.55;cursor:default}label{display:block;margin-top:12px;
 <label><input type="checkbox" id="r" checked> запомнить на этом устройстве</label>
 <button id="b">Открыть</button><p class="err" id="e"></p></form>
 <script>
+if(location.protocol=="http:"&&location.hostname.endsWith("iromanov.com"))location.replace("https:"+location.href.slice(5));
 (()=>{
 const $=i=>document.getElementById(i),IT=1000000,norm=s=>s.toLowerCase().replace(/ё/g,"е").replace(/[\s\-–—.,]+/g," ").trim();
 const open_=async(pw,rem)=>{pw=norm(pw);$('e').textContent='Расшифровываю…';$('b').disabled=true;
